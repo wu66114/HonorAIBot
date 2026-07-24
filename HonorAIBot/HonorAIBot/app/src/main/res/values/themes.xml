@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HonorAIBot" parent="Theme.MaterialComponents.Dark.NoActionBar">
+        <item name="colorPrimary">#FFD4A017</item>
+        <item name="colorPrimaryDark">#FFB8860B</item>
+        <item name="colorAccent">#FFE94560</item>
+        <item name="android:statusBarColor">#FF0F0F1A</item>
+        <item name="android:navigationBarColor">#FF0F0F1A</item>
+        <item name="android:background">#FF0F0F1A</item>
+    </style>
+
+    <style name="Theme.HonorAIBot.Light" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#FFD4A017</item>
+        <item name="colorPrimaryDark">#FFB8860B</item>
+        <item name="colorAccent">#FFE94560</item>
+    </style>
+</resources>

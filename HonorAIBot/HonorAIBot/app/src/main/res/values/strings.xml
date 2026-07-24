@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">王者AI助手</string>
+    <string name="accessibility_description">王者AI助手无障碍服务，用于自动操作王者荣耀游戏</string>
+    <string name="accessibility_service_label">王者AI助手服务</string>
+
+    <!-- 主界面 -->
+    <string name="title_main">王者AI助手</string>
+    <string name="btn_select_hero">选择英雄</string>
+    <string name="btn_start_bot">启动AI</string>
+    <string name="btn_stop_bot">停止AI</string>
+    <string name="btn_settings">设置</string>
+    <string name="status_idle">待机中</string>
+    <string name="status_running">AI运行中</string>
+    <string name="status_stopped">已停止</string>
+    <string name="hint_enable_accessibility">请先开启无障碍服务权限</string>
+
+    <!-- 英雄选择 -->
+    <string name="title_hero_select">选择要使用的英雄</string>
+    <string name="hero_kuangtie">狂铁</string>
+    <string name="hero_caocao">曹操</string>
+    <string name="hero_nezha">哪吒</string>
+
+    <!-- 设置 -->
+    <string name="title_settings">AI设置</string>
+    <string name="pref_response_speed">响应速度</string>
+    <string name="pref_attack_mode">攻击模式</string>
+    <string name="pref_auto_skill">自动放技能</string>
+    <string name="pref_auto_move">自动走位</string>
+    <string name="pref_auto_buy">自动买装备</string>
+    <string name="pref_low_hp_retreat">低血量撤退</string>
+    <string name="pref_low_hp_threshold">低血量阈值</string>
+
+    <!-- 英雄描述 -->
+    <string name="desc_kuangtie">对抗路战士/坦克，能量充能机制，强续航强控制</string>
+    <string name="desc_caocao">对抗路/打野战士，技能后强化普攻，高吸血高机动</string>
+    <string name="desc_nezha">对抗路/打野战士，全图支援大招，真实护盾灼烧</string>
+</resources>
